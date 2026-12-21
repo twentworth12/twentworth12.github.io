@@ -77,10 +77,17 @@ a:hover { color: var(--accent); }
   font-size: 19px;
   letter-spacing: -0.01em;
 }
+.site-nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
 .site-nav a {
   color: var(--muted);
   font-size: 15px;
   margin-left: 16px;
+  white-space: nowrap;
 }
 .site-nav a:hover { color: var(--fg); }
 
@@ -385,4 +392,6 @@ a:hover { color: var(--accent); }
   .post-featured { padding: 20px; }
   .post-featured .post-title { font-size: 23px; }
   .post-row { padding: 16px; margin: 0 -16px; }
+  .site-title { font-size: 17px; }
+  .site-nav a { margin-left: 12px; font-size: 14px; }
 }
