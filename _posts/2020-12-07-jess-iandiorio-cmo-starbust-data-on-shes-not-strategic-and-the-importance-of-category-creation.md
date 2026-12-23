@@ -24,9 +24,9 @@ Jess, your background.  You have the Midas touch. you worked at Endeca. One of 
 
 Then you went to Acquia where of course you had the misfortunate working with me, another very successful company you went to drift for a little bit. You went to Mirakl who raised a ton of money. and now you're at Starburst Data. You've had a pretty awesome run.
 
-**Jess Iandiorio:** Thanks. Yeah. when I look back, I'm like, I have no idea how it all happened, but it's been a pretty wild ride and I've been with some successful companies, so it's been good. And, you were a big part of that.
+**Jess Iandiorio:** Thanks. Yeah. when I look back, I'm like, I have no idea how it all happened, but it's been a pretty wild ride and I've been with some successful companies, so it's been good. And, you were a big part of
 
-**Tom Wentworth:** Thank you. Tell us about Starburst Data. So what does Starburst data do ?
+**Tom Wentworth:** that. Thank you. Tell us about Starburst Data. So what does Starburst data do ?
 
 **Jess Iandiorio:** come up for an elevator pitch on the spot.
 
@@ -60,9 +60,9 @@ You know, on the upside, you have a lot of opportunities and levers to pull. but
 
 Companies stand to benefit from. And so you, you open the door, you create the market, you invest in analyst relations, like, you know, this intimately. And then it just creates this market for others to come in and benefit from. And, and that gets tough, especially when those competitors start hitting Gardener's radar and they come into the evaluations and it's like a sad circle of, you know, unfortunate circumstances, which are just ultimately required for creating the category, creating the visibility, the open project.
 
-**Tom Wentworth:** So. Yeah. I think when we, obviously, we experienced a lot of those challenges, but it's hard. when you have to market open source, how do you think about budget allocation? How do you think about resource allocation? Those are hard questions.
+**Tom Wentworth:** So. Yeah. I think when we, obviously, we experienced a lot of those challenges, but it's hard. when you have to market open source, how do you think about budget allocation? How do you think about resource allocation? Those are hard
 
-**Jess Iandiorio:** I think it's fascinating. So, so as a result of the experience at Acquia and how, and how focused I got on budget management at miracle, my budget right now, I actually have every line item attached to what piece of the strategy does it influence?
+**Jess Iandiorio:** questions. I think it's fascinating. So, so as a result of the experience at Acquia and how, and how focused I got on budget management at miracle, my budget right now, I actually have every line item attached to what piece of the strategy does it influence?
 
 And one of the pieces of the strategy is to evangelize Presto. And so I can actually to the degree of, I think it's around 10% of my budget. Is kind of roughly allowed to go towards just marketing open source. And then that helps me keep my eye sort of on the prize, so to speak and make sure that we're focused on doing the right things that are going to develop our business.
 
@@ -106,7 +106,9 @@ Followed a meal immediately by product marketing. You know, when, you know, we'd
 
 **Tom Wentworth:** Nice. So one of the things about you too, that's I find interesting is like I post a lot of low quality content all over the place frequently. You post content once a year, there you're good for a Jess medium posts or maybe even actually once every other year, if I go back and look at the data, but when you post something it's true evergreen awesome content.
 
-And I think your most is this your most recent, I assume your most recent it's from August. The real reason women aren't getting ahead in tech. She's not strategic. So before I talk to this, I want to tell a little story. there's a few things about you. I remember vividly you were an awesome negotiator, which is hard for people when we would talk about when you're  promotion to be a VP of product marketing, you did what I would encourage everyone to do, which is you knew what your worth to the organization and you fought for what you deserved. , but another thing you fought for which I was like, why would she want to do this?
+And I think your most is this your most recent, I assume your most recent it's from August. The real reason women aren't getting ahead in tech. She's not strategic. So before I talk to this, I want to tell a little story. there's a few things about you. I remember vividly you were an awesome negotiator, which is hard for people
+
+when we would talk about when you're  promotion to be a VP of product marketing, you did what I would encourage everyone to do, which is you knew what your worth to the organization and you fought for what you deserved. , but another thing you fought for which I was like, why would she want to do this?
 
 You fought really hard to get into that weekly leadership meeting.
 
@@ -328,9 +330,9 @@ and I see that we need a different vehicle to communicate who we are and how we'
 
 And this is a fundamental part of that play. Bigger book is the Frodo, the from two, So I love this work. I think it is real. I think it is fundamental to companies that need it just don't do it if you don't, because it's way too hard. It's way too expensive. It takes too long and people won't understand it.
 
-**Tom Wentworth:** Do you want to disclose, do you have any sort of financial relationship with play bigger? Do you have any, are you getting paid?
+**Tom Wentworth:** Do you want to disclose, do you have any sort of financial relationship with play bigger? Do you have any, are you getting
 
-**Jess Iandiorio:** no, but we did actually evaluate bringing them on as advisors at miracle and their model is interesting. It's equity based. interesting. Wow. Yeah. And, and we did not choose to go down that path, but I did go to the conference.
+**Jess Iandiorio:** paid? no, but we did actually evaluate bringing them on as advisors at miracle and their model is interesting. It's equity based. interesting. Wow. Yeah. And, and we did not choose to go down that path, but I did go to the conference.
 
 I've got the lightning strike book right here and I have, I'm, you know, I'm a disciple. I think it's, you know, it can be overdone. People can misunderstand it and it can be a buzzword or it can be real. And I think they've got a great framework.
 
@@ -350,10 +352,13 @@ So I think it's part is it lets us figure out what we're gonna say no to in the 
 
 The CEO has to give that tip that pitch for the next two to three years. So they better love it and champion it and make sure the organization oriented
 
-**Tom Wentworth:** and well, thank you so much for joining me. I really appreciate it. I'm looking forward to your next post.
+**Tom Wentworth:** and
 
-**Jess Iandiorio:** All right. Several months from now in 2023.
+ well, thank you so much for joining me. I really appreciate it. I'm looking forward to your next post.
 
+**Jess Iandiorio:** All right. Several months from now
+
+**Tom Wentworth:** in 2023.
 
 **Jess Iandiorio:** Perfect.
 

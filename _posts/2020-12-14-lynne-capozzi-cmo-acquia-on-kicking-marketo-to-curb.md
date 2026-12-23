@@ -154,9 +154,9 @@ It's this awful website that's slow and hard to navigate with content that's dat
 
 Well, everything else is going to work better because we have this amazing website. and you guys work with an agency to like a pretty big, pretty big digital agency.
 
-**Lynne Capozzi:** We did. We did that.
+**Lynne Capozzi:** We did. We
 
-**Tom Wentworth:** How did you select that agency? How, how complex of a process was that?
+**Tom Wentworth:** did that. How did you select that agency? How, how complex of a process was that?
 
 **Lynne Capozzi:** well, it was a typical RFP process.
 
@@ -296,9 +296,9 @@ and I make sure that I carve out enough time to spend enough focus
 
 So, but there's a, there's a lot of other meetings in between. No question.
 
-**Tom Wentworth:** Well, the next thing I'll steal from you is going to be scrum week. If I come up with a better name for it, I will let you know, but I probably will just keep the name and your honor, and we'll cause it was such a great idea right.
+**Tom Wentworth:** Well, the next thing I'll steal from you is going to be scrum week. If I come up with a better name for it, I will let you know, but I probably will just keep the name and your honor, and we'll cause it was such a great idea
 
-**Lynne Capozzi:** I love it. It really is a, I don't know. It's I think it's one of the best, best gifts I've been given to the team, you know? Cause they really, they really value it a lot. And people will say when scrum week, when is it?
+**Lynne Capozzi:** right. I love it. It really is a, I don't know. It's I think it's one of the best, best gifts I've been given to the team, you know? Cause they really, they really value it a lot. And people will say when scrum week, when is it?
 
 When is it? You know? So I know that
 
@@ -308,22 +308,23 @@ When
 
 **Lynne Capozzi:** we were in the, when we were in the office, I used to walk around to make sure there wasn't any violations going on. It became a kid, became a joke, you know, but if two people were sitting in a conference room together, I'd come in and this isn't a meeting, is it? And
 
-**Tom Wentworth:** here it came a joke.
+**Tom Wentworth:** here
 
-**Lynne Capozzi:** So
+**Lynne Capozzi:** it came a joke. So
 
 **Tom Wentworth:** that's hilarious.
 
-**Lynne Capozzi:** It was awesome. I can't do that virtually.
+**Lynne Capozzi:** It was awesome. I can't do that
 
-**Tom Wentworth:** Yeah. I learned a lot from you just in that time they had Acquia, you  embodied a lot of what it takes to be CMO of a really big company and a lot of those types of lessons  I'm trying to apply here.
+**Tom Wentworth:** virtually. Yeah. I learned a lot from you just in that time they had Acquia, you  embodied a lot of what it takes to be CMO of a really big company and a lot of those types of lessons  I'm trying to apply here.
 
 So I'll definitely apply the scrum lesson here as well. But I do want to thank you for yeah. For helping me out.
 
 **Lynne Capozzi:** Thank you. And I've learned a lot from you as well. So we miss having you on stage.
 
-**Tom Wentworth:** You miss  my speaking, it incredibly fast pace. That was my biggest contribution and a hundred ideas.
+**Tom Wentworth:** You miss  my speaking, it incredibly fast pace. That was my biggest contribution
 
+**Lynne Capozzi:** and a hundred ideas.
 
 **Tom Wentworth:** And a hundred ideas and one of them would be good. I still, I see the website still has my idea, like putting the picture of dress on it still. So that was apparently good enough to have lasted for 12 months.
 

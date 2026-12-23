@@ -234,8 +234,9 @@ Whereas, because I own revenue. If I didn't own the sales number, I would never 
 
 We have lots of rope to make brand, you know, quote unquote brand investments, which I'm doing at a much bigger rate now, but it's only because you're hitting the numbers and and you know,
 
-**Kyle York:** the numbers are here to a scale. Or the budgets are just big enough that you can do things with they're just big enough.
+**Kyle York:** the numbers are here to a scale. Or the budgets are just big enough that you can do things with
 
+**Tom Wentworth:** they're just big enough.
 
 **Kyle York:** I'm giving a little pitch to get a little bit more budget for my man, Tom,
 
@@ -297,9 +298,9 @@ Cause you're pretty, you're pretty you know, you're a great speaker, got a lot o
 
 **Kyle York:** How did you
 
-**Tom Wentworth:** get through that?
+**Tom Wentworth:** get
 
-**Kyle York:** Yeah, I mean, I did the, the, the media trainings of them internal media trainings or corporate comms. I developed an unbelievably, mutually respectful relation with Deborah Ellinger who's, you know, she's the bottom of every press release that Oracle puts out.
+**Kyle York:** through that? Yeah, I mean, I did the, the, the media trainings of them internal media trainings or corporate comms. I developed an unbelievably, mutually respectful relation with Deborah Ellinger who's, you know, she's the bottom of every press release that Oracle puts out.
 
 She's been there, Mitch. Geez, maybe 20 years. She's out in New York. She's tremendous woman. We're friends, you know, we're Instagram pals. Right. But Deborah, you know, They very rarely would let me be alone. Anybody. There, there was always a PR counterpart in the mix. I would also, we earn a lot of respect with them or Adam who's my co-founder in New York.
 

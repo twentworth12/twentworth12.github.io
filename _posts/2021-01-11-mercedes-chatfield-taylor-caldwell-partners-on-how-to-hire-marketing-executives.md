@@ -156,9 +156,9 @@ It's that old adage about go slow to go fast. And when you skip that step, it is
 
 You feel obviously marketers, there's this old adage that we have this shortest time of anyone in the C suite and, you know, marketers lose their job.
 
-**Mercedes Chatfield-Taylor:** He says might have the shortest time of anyone in the C-suite right now. Fat too.
+**Mercedes Chatfield-Taylor:** He says might have the shortest time of anyone in the C-suite right now. Fat
 
-**Tom Wentworth:** Chatty. Fair enough. Is there anything, what makes, what makes marketing in particular more difficult to recruit for?
+**Tom Wentworth:** too. Chatty. Fair enough. Is there anything, what makes, what makes marketing in particular more difficult to recruit for?
 
 **Mercedes Chatfield-Taylor:** Yeah, I think part of the challenge is that. Companies don't understand what marketing can or can't do. And so often marketing becomes this catch all for, you know, we can't find product market fit, so let's hire a marketer to come in and market us so that product so that the market finds us. And that's not something marketing can solve for.
 
@@ -236,12 +236,13 @@ No, no personal biases there, but
 
 Well, it's not an alligator on your pillow.
 
-**Tom Wentworth:** It's that is a Aruba lizard and a Roomba lizard.
+**Tom Wentworth:** It's that is a Aruba lizard
 
+**Mercedes Chatfield-Taylor:** and a Roomba lizard.
 
-**Tom Wentworth:** Yeah, it's a lizard. My daughter likes to decorate the, my zoom meeting couch with stuff and for whatever reason it previously was Yoda, but now it's a, it's a lizard. So that's so awesome.
+**Tom Wentworth:** Yeah, it's a lizard. My daughter likes to decorate the, my zoom meeting couch with stuff and for whatever reason it previously was Yoda, but now it's a, it's a lizard. So
 
-**Mercedes Chatfield-Taylor:** Disqualifiers. There are a lot of things that are red flags LinkedIn profiles that have unprofessional photographs are a huge flag, particularly for someone who's a marketer, they need to know how to market themselves. So if they have a an unprofessional of a photo, that's not professional if they have a. Too many roles and too short of a time.
+**Mercedes Chatfield-Taylor:** that's so awesome. Disqualifiers. There are a lot of things that are red flags LinkedIn profiles that have unprofessional photographs are a huge flag, particularly for someone who's a marketer, they need to know how to market themselves. So if they have a an unprofessional of a photo, that's not professional if they have a. Too many roles and too short of a time.
 
 Yeah. I don't really care what the story is. The optics are, are not something that I can bring to a client. So if you have five jobs in five years, that's a real problem for someone like me, who is paid to bring on board, somebody who is going to be there long enough. To make an impact and to live with it, that impact.
 
@@ -255,9 +256,9 @@ A trail there. If you were at, you know SendGrid that got bought by Twilio, that
 
 Acquired by, you know, or acquired by, and then you'll dig in and find out that they weren't there when the company was acquired. That's another huge red disqualifier for me. If there are discrepancies on your LinkedIn, if you put acquired by so-and-so on your LinkedIn and it's after you left, and it's not clear that it's after you left, that's a, that's a challenge for, for us.
 
-**Tom Wentworth:** Yeah, I think I have acquired by only because sometimes the lineage of the companies, like they just a company that was acquired by went away. And I want to try to create some sort of reference back to it used to be called this. Yeah. No, that makes sense. That makes perfect sense.
+**Tom Wentworth:** Yeah, I think I have acquired by only because sometimes the lineage of the companies, like they just a company that was acquired by went away. And I want to try to create some sort of reference back to it used to be called this. Yeah. No, that makes sense. That makes
 
-**Mercedes Chatfield-Taylor:** That makes perfect sense.
+**Mercedes Chatfield-Taylor:** perfect sense. That makes perfect sense.
 
 **Tom Wentworth:** I think it's a really good point because a lot of, you know, a lot of CMOs unfortunately have short tenure. And if you choose wisely, if you choose poorly. So it's so important to pick a company that you, you can be successful at, because you can sort of tell, even if it wasn't your fault, it reflects poorly on you.
 
