@@ -4,6 +4,9 @@ title: "We've Reached the Performative Era of AI in GTM"
 date: 2026-09-03 14:12:00 +0000
 categories:
   - "Marketing"
+kind: essay
+topics:
+  - "AI & Agents"
 ---
 We've reached the performative era of AI in GTM.
 

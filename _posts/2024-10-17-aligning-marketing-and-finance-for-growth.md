@@ -4,6 +4,9 @@ title: "Aligning Marketing and Finance for Growth"
 date: 2024-10-17 20:59:46 +0000
 categories:
   - "Uncategorized"
+kind: note
+topics:
+  - "Marketing Leadership"
 ---
 <a href="https://podcasters.spotify.com/pod/show/b2brevenuevitals/episodes/RV218---Aligning-Marketing-and-Finance-for-Growth--Go-To-Market-Live-Episode-35-e2pn3g0/a-abj3qdh" class="wp-block-jetpack-podcast-player jetpack-podcast-player__direct-link">https://podcasters.spotify.com/pod/show/b2brevenuevitals/episodes/RV218---Aligning-Marketing-and-Finance-for-Growth--Go-To-Market-Live-Episode-35-e2pn3g0/a-abj3qdh</a>
 

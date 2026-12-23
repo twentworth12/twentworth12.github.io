@@ -4,6 +4,11 @@ title: "Let's Talk About \"Claude\""
 date: 2026-07-20 14:38:33 +0000
 categories:
   - "AI"
+kind: essay
+topics:
+  - "AI & Agents"
+start_here: true
+start_order: 4
 ---
 You love it, I love it. Claude is all over my feed and I love hearing stories about marketers nerding out in Claude Code.
 

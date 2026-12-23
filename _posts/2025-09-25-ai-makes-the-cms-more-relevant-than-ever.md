@@ -4,6 +4,9 @@ title: "AI Makes the CMS More Relevant Than Ever"
 date: 2025-09-25 22:17:13 +0000
 categories:
   - "Uncategorized"
+kind: note
+topics:
+  - "AI & Agents"
 ---
 Here's a podcast I recorded with Progress Software on how AI impacts content management
 

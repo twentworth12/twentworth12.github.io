@@ -4,6 +4,9 @@ title: "Stop Using Someone Else’s Playbook"
 date: 2024-07-17 10:16:16 +0000
 categories:
   - "Uncategorized"
+kind: essay
+topics:
+  - "Marketing Leadership"
 ---
 <iframe style="border-radius:12px" src="https://open.spotify.com/embed/episode/0tZOiJQsorXIjQYieDBqZq" width="100%" height="232" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 

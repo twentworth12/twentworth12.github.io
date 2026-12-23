@@ -8,6 +8,9 @@ tags:
   - "Big Data"
   - "Data Science"
   - "Predictive Analytics"
+kind: essay
+topics:
+  - "Marketing Leadership"
 ---
 Marketers like to claim that we’re data driven, but are we… *really*? Sure, we track our lead conversion funnel from acquisition through conversion to paid customers. We use campaign attribution to figure out where to invest our budget to generate the highest return. We personalize our emails, A\|B test websites and landing pages, and create beautiful reports in Excel or Tableau proving our contribution to growth. Data certainly isn’t the problem. From Salesforce and Google Analytics to DMPs to enterprise-scale data warehouses and data lakes, marketers have more data than ever and plenty of ways to report on it. The real challenge is still turning data into “oh shit, now what do I do now?” And because that’s hard, I think most of what we end up doing is making data-informed decisions — using data to reinforce our intuition and prior experience. Certainly a positive step forward from Mad Men marketing where an unknown half of marketing spend was wasted. But being informed by data is something very different from being driven by it. If we’re honest, we’re missing the most important part of the data-driven marketing equation; the part that separates us from our own bias, uncovers the hidden insights not visible in pretty charts and graphs, and most importantly reveals the mathematical truth behind the decisions we’re making.
 

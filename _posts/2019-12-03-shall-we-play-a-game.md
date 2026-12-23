@@ -4,6 +4,9 @@ title: "Shall we play a game?"
 date: 2019-12-03 15:26:07 +0000
 categories:
   - "Uncategorized"
+kind: essay
+topics:
+  - "Marketing Leadership"
 ---
 TL;DR I started a new job as the [Chief Marketing Officer](https://www.linkedin.com/in/twentworth/) of [Recorded Future](https://recordedfuture.com). We empower organizations to reveal unknown security threats before they impact business, and enable teams to respond to alerts 10 times faster. If you want to hear the why, read on...
 

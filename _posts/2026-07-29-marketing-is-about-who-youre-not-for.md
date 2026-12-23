@@ -4,6 +4,9 @@ title: "Marketing Is About Who You're Not For"
 date: 2026-07-29 12:41:00 +0000
 categories:
   - "Marketing"
+kind: essay
+topics:
+  - "Product Marketing"
 ---
 Marketing is also about communicating who you are not for.
 

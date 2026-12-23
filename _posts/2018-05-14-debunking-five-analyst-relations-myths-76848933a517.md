@@ -8,6 +8,9 @@ tags:
   - "Forrester Research"
   - "Gartner"
   - "Marketing"
+kind: essay
+topics:
+  - "Product Marketing"
 ---
 Analyst relations is easily the most misunderstood function in marketing. I’ve been involved with analyst relations — or AR — for over a decade, working on dozens of Gartner Magic Quadrants and Forrester Waves. I’ve experienced the impact that analyst relations, when done well, can have on growth. And I know how much time and effort it takes to do it right. It’s not witchcraft nor is it a simple “spend more / do better” formula. It’s time to set the record straight, so in this post I’m going to debunk five of the most common myths I’ve come across. Well, turns out this ex-mathematician is not great at counting, so I’ll be dubunking a bonus 6th myth as well :)
 

@@ -8,6 +8,9 @@ tags:
   - "Demand Generation"
   - "Marketing"
   - "SaaS"
+kind: essay
+topics:
+  - "Demand Generation"
 ---
 I recently came across a <a href="https://mattermark.com/effective-lead-scoring-includes-company-data/?utm_campaign=Sales%20Insights&amp;utm_content=40409664&amp;utm_medium=social&amp;utm_source=twitter" target="_blank" rel="noopener">lead scoring</a> article on the <a href="https://medium.com/u/40233f4ee393" target="_blank" rel="noopener">Mattermark</a> blog that reminded me of a post I’ve been wanting to write for a while: **the way nearly everyone is doing lead scoring is totally wrong.** In the modern era of data-driven marketing where marketers boast about being able to connect every penny of marketing spend to revenue, we are using nothing more than gut instinct and anecodotal feedback to figure out the best leads to pass to sales. The main culprit for this data-driven nightmare is the way lead scoring is implemented in marketing automation systems like Marketo and Pardot. For example, here’s how lead scoring currently works in Pardot: at the system level, you can assign points to specific actions like email opens, page views, form submissions etc.
 

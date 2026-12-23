@@ -4,6 +4,9 @@ title: "Go Big or Don't Go"
 date: 2026-09-08 16:18:00 +0000
 categories:
   - "Marketing"
+kind: essay
+topics:
+  - "Marketing Leadership"
 ---
 If you aren't willing to go big, don't go.
 

@@ -4,6 +4,10 @@ title: "Lessons Learned Shifting to Product Qualified Leads"
 date: 2017-06-27 14:14:19 +0000
 categories:
   - "Uncategorized"
+kind: essay
+topics:
+  - "Product Marketing"
+  - "Demand Generation"
 ---
 ### The Death of the Marketing Qualified Lead?
 

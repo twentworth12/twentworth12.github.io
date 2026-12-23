@@ -3,6 +3,9 @@ layout: post
 title: "Their Playbook Won't Work for You"
 date: 2026-07-08 12:11:05 +0000
 categories: ["Marketing"]
+kind: essay
+topics:
+  - "Marketing Leadership"
 ---
 Reminder that just because it worked for Ramp or Wiz or Rippling or ElevenLabs or Clay or whatever incredibly well funded startup you admire doesn't mean it will work for you.
 

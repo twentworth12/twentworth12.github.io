@@ -7,6 +7,9 @@ categories:
 tags:
   - "Business"
   - "Startup"
+kind: essay
+topics:
+  - "Writing"
 ---
 Hey kids: I know you hate all that summer reading you get assigned at the end of every school year. But when you grow up, you’ll discover that reading books is actually the best part of your summer vacation. Here’s what I read on my summer vacation.
 

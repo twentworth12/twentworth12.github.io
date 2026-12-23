@@ -1,5 +1,11 @@
 <footer class="site-footer">
   <div class="wrap">
+    <a href="{{ '/topics/' | relative_url }}">Topics</a>
+    <span class="dot">·</span>
+    <a href="{{ '/notes/' | relative_url }}">Notes &amp; Links</a>
+    <span class="dot">·</span>
+    <a href="{{ '/podcasts/' | relative_url }}">Podcasts</a>
+    <span class="dot">·</span>
     <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
     <span class="dot">·</span>
     <span>&copy; {{ site.time | date: "%Y" }} {{ site.title }}</span>

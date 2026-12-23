@@ -1,0 +1,24 @@
+{%- comment -%}
+  Build a readable excerpt. Replace closing block tags and newlines with spaces
+  before stripping HTML so paragraphs do not smash together.
+{%- endcomment -%}
+{%- assign excerpt_words = include.words | default: 40 -%}
+{%- assign excerpt = include.content
+  | replace: '</p>', ' '
+  | replace: '</P>', ' '
+  | replace: '</h1>', ' '
+  | replace: '</h2>', ' '
+  | replace: '</h3>', ' '
+  | replace: '</h4>', ' '
+  | replace: '</li>', ' '
+  | replace: '</div>', ' '
+  | replace: '</blockquote>', ' '
+  | newline_to_br
+  | replace: '<br />', ' '
+  | replace: '<br/>', ' '
+  | replace: '<br>', ' '
+  | strip_html
+  | normalize_whitespace
+  | strip
+  | truncatewords: excerpt_words
+-%}{{ excerpt }}

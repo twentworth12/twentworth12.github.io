@@ -8,6 +8,9 @@ tags:
   - "Marketing"
   - "SaaS"
   - "Startup"
+kind: essay
+topics:
+  - "Marketing Leadership"
 ---
 #### No one got fired for buying IBM?
 

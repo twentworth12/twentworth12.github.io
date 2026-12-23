@@ -4,6 +4,9 @@ title: "My Winter 23 Book Report"
 date: 2023-03-21 19:10:44 +0000
 categories:
   - "Uncategorized"
+kind: essay
+topics:
+  - "Writing"
 ---
 TL;DR: In this post, I reviewed five fascinating books that I read while recently on vacation: "Becoming Steve Jobs," an in-depth biography exploring Jobs' life and career; "Build," which shares Tony Fadell's experiences developing the iPod and his unique approach to innovation; "Never Finished," where David Goggins emphasizes the continuous nature of personal growth and mental resilience; "Friends, Lovers, and the Big Terrible Thing," Matthew Perry's brutally honest memoir about his struggles with addiction; and "After Steve," which delves into the transformation of Apple's culture and identity after Jobs' passing, focusing on Jony Ive's story.
 

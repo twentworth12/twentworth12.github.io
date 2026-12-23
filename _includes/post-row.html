@@ -1,0 +1,7 @@
+{%- assign row_post = include.post -%}
+<li>
+  <a class="post-row" href="{{ row_post.url | relative_url }}">
+    <span class="post-title">{{ row_post.title | escape }}</span>
+    <time datetime="{{ row_post.date | date_to_xmlschema }}">{{ row_post.date | date: "%b %-d" }}</time>
+  </a>
+</li>

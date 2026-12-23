@@ -4,6 +4,9 @@ title: "There and back again"
 date: 2019-03-11 06:52:30 +0000
 categories:
   - "Uncategorized"
+kind: essay
+topics:
+  - "Marketing Leadership"
 ---
 Today I started a new job at [Acquia](https://acquia.com/), the open source digital experience company. Yeah, that Acquia.\
 

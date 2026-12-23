@@ -4,6 +4,9 @@ title: "Standout Startup Brands: Tom Wentworth – CMO, Recorded Future"
 date: 2024-04-29 17:16:57 +0000
 categories:
   - "Uncategorized"
+kind: note
+topics:
+  - "Product Marketing"
 ---
 Here’s a podcast episode I recorded with Amrita Gurney and Janessa Lantz
 

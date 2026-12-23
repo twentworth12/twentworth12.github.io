@@ -3,6 +3,11 @@ layout: post
 title: "Product Marketing Is the Best Marketing"
 date: 2026-06-30 15:59:11 +0000
 categories: ["Marketing"]
+kind: essay
+topics:
+  - "Product Marketing"
+start_here: true
+start_order: 5
 ---
 Need to clear something up based on a bunch of LinkedIn posts recently:
 

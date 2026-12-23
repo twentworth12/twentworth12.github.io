@@ -7,6 +7,9 @@ categories:
 tags:
   - "Marketing"
   - "Startup"
+kind: essay
+topics:
+  - "Marketing Leadership"
 ---
 We’re starting to <a href="http://www.marketergizmo.com/an-introduction-to-scrumban-for-agile-marketing/" target="_blank" rel="noopener">run a Scrumban process</a> in RapidMiner marketing. Scrumban is a great way accelerate output by creating more transparency around priorities in the hectic world of startup marketing. We’ve got our Scrumban board, with all colorful kanbans beautifully laid out into various columns.
 

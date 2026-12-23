@@ -4,6 +4,9 @@ title: "On Cambridge Analytica"
 date: 2019-08-06 18:34:09 +0000
 categories:
   - "Uncategorized"
+kind: essay
+topics:
+  - "Writing"
 ---
 Last night I watched the [Great Hack on Netflix](https://www.youtube.com/watch?v=iX8GxLP1FHo). Highly recommended. Here's a TL;DR oversimplification on how it all worked: 
 

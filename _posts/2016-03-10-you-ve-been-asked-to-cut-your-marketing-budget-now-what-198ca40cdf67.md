@@ -8,6 +8,9 @@ tags:
   - "CMO"
   - "Startup"
   - "Venture Capital"
+kind: essay
+topics:
+  - "Marketing Leadership"
 ---
 Unicorpses. Layoffs. Bursting bubbles. Winter is coming. Every day <a href="http://time.com/money/4159637/market-hidden-bubble/" target="_blank" rel="noopener">there’s a new story</a> on the 2016 techpocalypse. Having lived through the 2000 dot com crash, this is nothing like it. But something has changed, so let’s start with a quick recap of how we got here. Starting in late 2012, tech companies began to raise massive funding rounds to chase growth. Here’s a chart put together by Tom Tunguz showing how the stock market once rewarded high growth tech companies:
 

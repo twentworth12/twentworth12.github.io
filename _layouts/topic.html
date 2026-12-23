@@ -1,0 +1,32 @@
+---
+layout: default
+---
+<article class="post">
+  <header class="post-header">
+    <p class="featured-kicker">Topic</p>
+    <h1 class="post-title">{{ page.title | escape }}</h1>
+  </header>
+
+  {%- assign topic_name = page.topic -%}
+  {%- assign posts_by_year = site.posts | group_by_exp: "post", "post.date | date: '%Y'" -%}
+  {%- for year in posts_by_year -%}
+    {%- assign year_posts = 0 -%}
+    {%- for post in year.items -%}
+      {%- if post.kind == "essay" and post.topics contains topic_name -%}
+        {%- assign year_posts = year_posts | plus: 1 -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {%- if year_posts > 0 -%}
+      <h2 class="year-label">{{ year.name }}</h2>
+      <ul class="post-list">
+        {%- for post in year.items -%}
+          {%- if post.kind == "essay" and post.topics contains topic_name -%}
+            {%- include post-row.html post=post -%}
+          {%- endif -%}
+        {%- endfor -%}
+      </ul>
+    {%- endif -%}
+  {%- endfor -%}
+
+  <p class="home-archive-links"><a href="{{ '/topics/' | relative_url }}">&larr; All topics</a></p>
+</article>

@@ -4,6 +4,11 @@ title: "The CMO Isn't the Best Marketer"
 date: 2026-08-04 13:20:00 +0000
 categories:
   - "Marketing"
+kind: essay
+topics:
+  - "Marketing Leadership"
+start_here: true
+start_order: 2
 ---
 The biggest misconception about the CMO role is that the CMO is the best marketer at the company.
 

@@ -3,6 +3,10 @@ layout: post
 title: "The Gap Between Marketing Engineers and Engineers Who Work on Marketing"
 date: 2026-07-09 21:10:48 +0000
 categories: ["Marketing"]
+kind: essay
+topics:
+  - "AI & Agents"
+  - "Marketing Leadership"
 ---
 I'm pretty technical for a CMO and I've always wanted to be an engineer. I got close as a long time sales engineer, but no one wants me writing production code.
 
