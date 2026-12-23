@@ -6,6 +6,7 @@ layout: default
   <p class="tagline">CMO at incident.io, engineer-turned-marketer. Writing about building modern marketing teams and how AI is rewriting the playbook. My rule of thumb: <strong>Marketing Output = AI × Taste²</strong>.</p>
   <nav class="home-social">
     <a href="/about/">About</a>
+    <a href="https://github.com/twentworth12/resume" rel="noopener" target="_blank">Resume</a>
     <a href="https://www.linkedin.com/in/twentworth/" rel="me noopener" target="_blank">LinkedIn</a>
     <a href="https://twitter.com/twentworth12" rel="me noopener" target="_blank">X</a>
     <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
@@ -35,25 +36,37 @@ layout: default
 {%- endif -%}
 
 <p class="section-label">Writing</p>
-<ul class="post-list">
-  {%- for post in site.posts -%}
-    {%- if post.url == featured.url -%}{%- continue -%}{%- endif -%}
-    {%- assign words = post.content | strip_html | number_of_words -%}
-    {%- assign minutes = words | divided_by: 200 | at_least: 1 -%}
-    <li>
-      <a class="post-row" href="{{ post.url | relative_url }}">
-        <span class="post-title">{{ post.title | escape }}</span>
-        <span class="post-meta">
-          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
-          <span class="dot">·</span>
-          <span>{{ minutes }} min read</span>
-        </span>
-        {%- assign excerpt = post.content | strip_html | strip_newlines | replace: '  ', ' ' | truncatewords: 28 | strip -%}
-        {%- if excerpt != "" -%}
-          <span class="post-excerpt">{{ excerpt }}</span>
-        {%- endif -%}
-        <span class="post-arrow" aria-hidden="true">&rarr;</span>
-      </a>
-    </li>
+{%- assign posts_by_year = site.posts | group_by_exp: "post", "post.date | date: '%Y'" -%}
+{%- for year in posts_by_year -%}
+  {%- assign year_posts = 0 -%}
+  {%- for post in year.items -%}
+    {%- unless featured and post.url == featured.url -%}
+      {%- assign year_posts = year_posts | plus: 1 -%}
+    {%- endunless -%}
   {%- endfor -%}
-</ul>
+  {%- if year_posts > 0 -%}
+    <h2 class="year-label">{{ year.name }}</h2>
+    <ul class="post-list">
+      {%- for post in year.items -%}
+        {%- if featured and post.url == featured.url -%}{%- continue -%}{%- endif -%}
+        {%- assign words = post.content | strip_html | number_of_words -%}
+        {%- assign minutes = words | divided_by: 200 | at_least: 1 -%}
+        <li>
+          <a class="post-row" href="{{ post.url | relative_url }}">
+            <span class="post-title">{{ post.title | escape }}</span>
+            <span class="post-meta">
+              <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
+              <span class="dot">·</span>
+              <span>{{ minutes }} min read</span>
+            </span>
+            {%- assign excerpt = post.content | strip_html | strip_newlines | replace: '  ', ' ' | truncatewords: 28 | strip -%}
+            {%- if excerpt != "" -%}
+              <span class="post-excerpt">{{ excerpt }}</span>
+            {%- endif -%}
+            <span class="post-arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+      {%- endfor -%}
+    </ul>
+  {%- endif -%}
+{%- endfor -%}
