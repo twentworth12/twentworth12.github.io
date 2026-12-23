@@ -8,6 +8,9 @@ tags:
   - "Demand Generation"
   - "SaaS"
   - "Salesforce"
+kind: essay
+topics:
+  - "Demand Generation"
 ---
 Few things cause CMOs to panic more than hearing the dreaded phrase “we need to widen the lead funnel” from the head of sales. Or the CEO. Or maybe even the board. What they all really want is more qualified opportunities and ultimately more ARR. Maybe that means widening the funnel. Maybe not. But the solution is much more complex than just delivering “more”. Let’s dig into what can go wrong when you try to widen the funnel. Every CMO has a version of this spreadsheet, that starts with an ARR target and spits out a lead, marketing-qualified lead (MQL), and sales-qualified opportunity (SQO) goal using historical funnel conversion metrics. Here’s a simple example using made-up numbers:
 

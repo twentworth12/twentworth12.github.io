@@ -6,6 +6,9 @@ categories:
   - "Uncategorized"
 tags:
   - "Salesforce"
+kind: essay
+topics:
+  - "Demand Generation"
 ---
 Want to do A/B testing in a Pardot Engagement Stream? You can’t :( Well, not without a little bit of customization. Here’s a simple workaround for doing A/B/N testing in a Pardot engagement stream using a Salesforce APEX trigger. I won’t get into the details of building an APEX trigger, so if you aren’t comfortable with adding code to Salesforce, ask your admin nicely for help. But it’s really pretty easy to do. The process looks like this:
 

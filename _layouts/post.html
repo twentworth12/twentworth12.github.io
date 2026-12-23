@@ -1,16 +1,35 @@
 ---
 layout: default
 ---
-{%- assign words = page.content | strip_html | number_of_words -%}
-{%- assign minutes = words | divided_by: 200 | at_least: 1 -%}
+{%- include reading-time.html content=page.content -%}
+{%- assign kind = page.kind | default: "essay" -%}
 <article class="post">
   <header class="post-header">
+    {%- if kind == "podcast" -%}
+      <p class="featured-kicker">Podcast</p>
+    {%- elsif kind == "note" -%}
+      <p class="featured-kicker">Note</p>
+    {%- endif -%}
     <h1 class="post-title">{{ page.title | escape }}</h1>
     <p class="post-meta">
       <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%b %-d, %Y" }}</time>
-      <span class="dot">·</span>
-      <span>{{ minutes }} min read</span>
+      {%- if minutes >= 2 -%}
+        <span class="dot">·</span>
+        <span>{{ minutes }} min read</span>
+      {%- endif -%}
     </p>
+    {%- if page.topics and page.topics.size > 0 -%}
+      <p class="post-topics">
+        {%- for topic_name in page.topics -%}
+          {%- assign topic_meta = site.data.topics | where: "name", topic_name | first -%}
+          {%- if topic_meta -%}
+            <a href="{{ '/topics/' | append: topic_meta.slug | append: '/' | relative_url }}">{{ topic_name }}</a>
+          {%- else -%}
+            <span>{{ topic_name }}</span>
+          {%- endif -%}
+        {%- endfor -%}
+      </p>
+    {%- endif -%}
   </header>
 
   <div class="prose">
@@ -18,6 +37,91 @@ layout: default
   </div>
 
   <footer class="post-footer">
-    <a href="{{ '/' | relative_url }}">&larr; All posts</a>
+    {%- assign same_kind = site.posts | where: "kind", kind -%}
+    {%- assign newer = nil -%}
+    {%- assign older = nil -%}
+    {%- assign seen = false -%}
+    {%- for p in same_kind -%}
+      {%- if p.url == page.url -%}
+        {%- assign seen = true -%}
+      {%- elsif seen == false -%}
+        {%- assign newer = p -%}
+      {%- elsif older == nil -%}
+        {%- assign older = p -%}
+      {%- endif -%}
+    {%- endfor -%}
+
+    {%- if newer or older -%}
+      <nav class="post-nav" aria-label="More essays">
+        {%- if older -%}
+          <a class="post-nav-link prev" href="{{ older.url | relative_url }}">
+            <span class="post-nav-label">Previous</span>
+            <span class="post-nav-title">{{ older.title | escape }}</span>
+          </a>
+        {%- else -%}
+          <span></span>
+        {%- endif -%}
+        {%- if newer -%}
+          <a class="post-nav-link next" href="{{ newer.url | relative_url }}">
+            <span class="post-nav-label">Next</span>
+            <span class="post-nav-title">{{ newer.title | escape }}</span>
+          </a>
+        {%- endif -%}
+      </nav>
+    {%- endif -%}
+
+    {%- if kind == "essay" -%}
+      {%- assign related_count = 0 -%}
+      {%- capture related_items -%}
+        {%- for p in site.posts -%}
+          {%- if related_count >= 3 -%}{%- break -%}{%- endif -%}
+          {%- if p.kind == "essay" and p.url != page.url and p.url != older.url and p.url != newer.url -%}
+            {%- assign shared = false -%}
+            {%- if page.topics and p.topics -%}
+              {%- for t in page.topics -%}
+                {%- if p.topics contains t -%}{%- assign shared = true -%}{%- endif -%}
+              {%- endfor -%}
+            {%- endif -%}
+            {%- if shared -%}
+              <li><a href="{{ p.url | relative_url }}">{{ p.title | escape }}</a></li>
+              {%- assign related_count = related_count | plus: 1 -%}
+            {%- endif -%}
+          {%- endif -%}
+        {%- endfor -%}
+      {%- endcapture -%}
+      {%- if related_count < 2 -%}
+        {%- assign related_count = 0 -%}
+        {%- capture related_items -%}
+          {%- for p in site.posts -%}
+            {%- if related_count >= 3 -%}{%- break -%}{%- endif -%}
+            {%- if p.kind == "essay" and p.url != page.url and p.url != older.url and p.url != newer.url -%}
+              <li><a href="{{ p.url | relative_url }}">{{ p.title | escape }}</a></li>
+              {%- assign related_count = related_count | plus: 1 -%}
+            {%- endif -%}
+          {%- endfor -%}
+        {%- endcapture -%}
+      {%- endif -%}
+      {%- if related_count > 0 -%}
+        <section class="related-posts">
+          <p class="section-label">You might also enjoy</p>
+          <ul>{{ related_items }}</ul>
+        </section>
+      {%- endif -%}
+    {%- endif -%}
+
+    <div class="author-footer">
+      <p class="author-name"><a href="{{ '/about/' | relative_url }}">Tom Wentworth</a> · CMO at incident.io</p>
+      <p class="author-links">
+        <a href="{{ '/about/' | relative_url }}">About</a>
+        <span class="dot">·</span>
+        <a href="{{ '/now/' | relative_url }}">Now</a>
+        <span class="dot">·</span>
+        <a href="https://www.linkedin.com/in/twentworth/" rel="me noopener" target="_blank">LinkedIn</a>
+        <span class="dot">·</span>
+        <a href="https://twitter.com/twentworth12" rel="me noopener" target="_blank">X</a>
+        <span class="dot">·</span>
+        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      </p>
+    </div>
   </footer>
 </article>

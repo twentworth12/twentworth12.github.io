@@ -8,6 +8,9 @@ tags:
   - "CMO"
   - "Entrepreneurship"
   - "SaaS"
+kind: essay
+topics:
+  - "Marketing Leadership"
 ---
 In no particular order, here are some of the lessons I’ve learned running marketing at three tech companies.
 

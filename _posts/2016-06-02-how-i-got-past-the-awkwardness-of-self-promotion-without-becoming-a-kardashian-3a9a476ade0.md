@@ -7,6 +7,9 @@ categories:
 tags:
   - "Medium"
   - "Writing"
+kind: essay
+topics:
+  - "Copywriting"
 ---
 Every time I come across one of those “top marketer” lists on Twitter or LinkedIn, a nervous anticipation builds as I quickly scan for my name. Sometimes I’m on them, most of the time I’m not. They are marketers we watch speak at tech conferences, follow on Twitter, subscribe to on Medium, and read about in the press.
 

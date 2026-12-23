@@ -4,6 +4,9 @@ title: "Sales Engineers are the MVPs of SaaS"
 date: 2019-07-22 18:18:13 +0000
 categories:
   - "Uncategorized"
+kind: essay
+topics:
+  - "Product Marketing"
 ---
 I graduated college back in the mid-90s when a 56k modem was considered high-speed internet. I started my tech career in QA at a software startup called AimTech that created authoring software for multimedia apps. We competed with Macromedia Director, and eventually Macromedia Flash.
 

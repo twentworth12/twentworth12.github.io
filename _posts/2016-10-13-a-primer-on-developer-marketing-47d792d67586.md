@@ -8,6 +8,9 @@ tags:
   - "Developer Relations"
   - "Marketing"
   - "Startup"
+kind: essay
+topics:
+  - "Product Marketing"
 ---
 TL;DR marketing to developers is hard, and you are probably doing it wrong.
 

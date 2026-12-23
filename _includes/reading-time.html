@@ -1,0 +1,2 @@
+{%- assign _rt_words = include.content | strip_html | number_of_words -%}
+{%- assign minutes = _rt_words | plus: 199 | divided_by: 200 -%}

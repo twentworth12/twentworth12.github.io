@@ -4,6 +4,9 @@ title: "Lifecycle of running a customer conference"
 date: 2024-08-22 18:55:56 +0000
 categories:
   - "Uncategorized"
+kind: note
+topics:
+  - "Marketing Leadership"
 ---
 \
 1 Conferences are great, let’s do one!\

@@ -7,6 +7,9 @@ categories:
 tags:
   - "Marketing"
   - "Sales"
+kind: essay
+topics:
+  - "Demand Generation"
 ---
 Five years ago, I was sitting at my desk working on a PowerPoint pitch for an upcoming customer visit. My boss stopped by and asked me a question that would change my life.
 

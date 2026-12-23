@@ -1,11 +1,32 @@
 title: Tom Wentworth
-description: Advice on tech marketing strategy and tactics.
+description: CMO at incident.io. Writing about AI-native marketing, product marketing, and building marketing teams.
 url: https://tomwentworth.com
+image: /assets/images/og-card.png
+logo: /apple-touch-icon.png
+
+twitter:
+  username: twentworth12
+  card: summary_large_image
 
 permalink: /:year/:month/:day/:title/
 
 header_pages:
   - about.md
+  - now.md
+  - resume.md
+  - podcasts.md
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/images/og-card.png
+  - scope:
+      path: ""
+      type: posts
+    values:
+      kind: essay
+      image: /assets/images/og-card.png
 
 markdown: kramdown
 kramdown:

@@ -8,6 +8,9 @@ tags:
   - "Collaboration"
   - "Microsoft"
   - "Slack"
+kind: essay
+topics:
+  - "Writing"
 ---
 <a href="https://blogs.office.com/2016/11/02/introducing-microsoft-teams-the-chat-based-workspace-in-office-365/" target="_blank" rel="noopener">Microsoft Teams</a> is set to take on the new breed of collaboration apps like Slack and Hipchat. Each collaboration area is called a Team — and each Team can have multiple channels. Within a channel you have all the basics like chat (with emojis!) and document sharing, but it really gets interesting when you connect Teams to other applications. Microsoft Teams launched with a bunch of connectors to popular apps like Trello, Jira, Zendesk, and many more — but it’s really easy to integrate almost anything with Teams using <a href="https://zapier.com" target="_blank" rel="noopener">Zapier</a> and Webhooks. <a href="https://sendgrid.com/blog/whats-webhook/" target="_blank" rel="noopener">Webhooks</a> are a type of event-driven API that lets you push and pull information between different types of apps. Lots of popular applications support Webhooks, including both Slack and Microsoft Teams. My objective was to create a channel for my marketing team at <a href="http://rapidminer.com" target="_blank" rel="noopener">RapidMiner</a> that would let me aggregate customer feedback — the NPS data we capture from <a href="https://www.surveymonkey.com/mp/take-a-tour/" target="_blank" rel="noopener">SurveyMonkey</a>. The first step is to add a Webhook to your Microsoft Teams channel. You’ll give the channel a name and a custom logo. Then your Webhook will provide a unique URL to receive the information you push from other apps like Zapier:
 

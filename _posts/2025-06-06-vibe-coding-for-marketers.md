@@ -4,6 +4,9 @@ title: "Vibe coding for marketers"
 date: 2025-06-06 15:05:02 +0000
 categories:
   - "Uncategorized"
+kind: note
+topics:
+  - "AI & Agents"
 ---
 Here's an end-to-end demo of how to vibe code a "lead magnet" using Claude Code.
 

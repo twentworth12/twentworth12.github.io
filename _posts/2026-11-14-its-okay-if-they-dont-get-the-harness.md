@@ -4,6 +4,10 @@ title: "It's Okay If They Don't Get the Harness"
 date: 2026-11-14 15:00:00 +0000
 categories:
   - "Marketing"
+kind: essay
+topics:
+  - "Product Marketing"
+  - "AI & Agents"
 ---
 It took Brian Halligan 3 minutes as the new/old CEO to reposition HubSpot as a "Customer Relationship Harness".
 

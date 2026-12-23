@@ -14,4 +14,4 @@ My rule of thumb for marketing: **Marketing Output = AI × Taste²**. AI is a mu
 
 I used to host the [Scaleup Marketing](https://open.spotify.com/show/4ZP6kmJc6bJuXvmWvjP2Fl) podcast, where I interviewed marketers I wanted to learn from.
 
-You can find me on [LinkedIn](https://www.linkedin.com/in/twentworth/) or [X](https://twitter.com/twentworth12), see my [Resume](https://github.com/twentworth12/resume), or [subscribe via RSS](/feed.xml).
+You can find me on [LinkedIn](https://www.linkedin.com/in/twentworth/) or [X](https://twitter.com/twentworth12), see what I'm doing [now](/now/) or my [Resume](/resume/), or [subscribe via RSS](/feed.xml).

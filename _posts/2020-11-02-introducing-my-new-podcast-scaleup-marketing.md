@@ -4,6 +4,9 @@ title: "Introducing my new podcast Scaleup Marketing"
 date: 2020-11-02 17:56:02 +0000
 categories:
   - "Uncategorized"
+kind: podcast
+topics:
+  - "Marketing Leadership"
 ---
 Today I launched a new podcast. You're thinking just what we need another podcast, right? Okay, fair enough.
 

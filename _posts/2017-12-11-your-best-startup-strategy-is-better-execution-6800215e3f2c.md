@@ -8,6 +8,9 @@ tags:
   - "Marketing"
   - "SaaS"
   - "Startup"
+kind: essay
+topics:
+  - "Marketing Leadership"
 ---
 It’s the *most wonderful time of the year*. No, not that time. The other one. The time where your startup gets together and starts planning for the upcoming year. Some of you have already finished this process, but with my fiscal year ending in January, I’m currently in the midst of it. That’s why this article from <a href="https://medium.com/u/8f77ce6336b5" target="_blank" rel="noopener">Sarah Hodges</a> on how to run better management team offsites caught my attention. \[embed\]https://twitter.com/pillar_vc/status/938471115894198272\[/embed\] In particular, I loved this quote from former colleague and friend <a href="https://medium.com/u/44121266265d" target="_blank" rel="noopener">Thomas Erickson</a>, the former CEO of Acquia.
 

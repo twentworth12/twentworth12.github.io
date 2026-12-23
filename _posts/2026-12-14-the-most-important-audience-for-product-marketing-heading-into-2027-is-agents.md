@@ -4,6 +4,10 @@ title: "The Most Important Audience for Product Marketing Heading Into 2027 Is A
 date: 2026-12-14 15:00:00 +0000
 categories:
   - "Marketing"
+kind: essay
+topics:
+  - "Product Marketing"
+  - "AI & Agents"
 ---
 Product marketing has always been a glue role to connect sales, product, and marketing, with the outputs being assets that make it easier to sell.
 

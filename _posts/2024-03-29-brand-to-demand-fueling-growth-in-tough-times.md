@@ -4,6 +4,9 @@ title: "Brand to Demand: Fueling Growth in Tough Times"
 date: 2024-03-29 16:13:52 +0000
 categories:
   - "Uncategorized"
+kind: note
+topics:
+  - "Product Marketing"
 ---
 Let's face it: it's tough out there. Marketers are being asked to do more, with less budget and fewer resources. The first budget casualty is almost always brand marketing, viewed as a luxury that can be trimmed when budgets tighten. And cutting brand investments is a terrible mistake.
 

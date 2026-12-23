@@ -4,6 +4,9 @@ title: "Eric Schurr on Great Product Marketing"
 date: 2020-11-09 13:55:58 +0000
 categories:
   - "Uncategorized"
+kind: podcast
+topics:
+  - "Product Marketing"
 ---
 On today’s episode of Scaleup Marketing, I talk to [Eric Schurr](https://www.linkedin.com/in/eschurr/), the former CMO of Carbon Black, and one of the best marketers to come out of the Boston tech ecosystem. I was [told by a former boss of mine](https://www.linkedin.com/in/tnerickson/) that Eric was the best product marketer he had ever worked with, and I think you’ll learn why in this episode.
 

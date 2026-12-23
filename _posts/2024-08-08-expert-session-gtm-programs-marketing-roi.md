@@ -4,6 +4,9 @@ title: "Expert Session: GTM Programs & Marketing ROI"
 date: 2024-08-08 13:05:16 +0000
 categories:
   - "Uncategorized"
+kind: note
+topics:
+  - "Demand Generation"
 ---
 Podcast with Chris Walker on a bunch of topics
 

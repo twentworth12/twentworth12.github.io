@@ -4,6 +4,11 @@ title: "Wentworth's Copywriting Law"
 date: 2026-07-21 15:39:20 +0000
 categories:
   - "Marketing"
+kind: essay
+topics:
+  - "Copywriting"
+start_here: true
+start_order: 1
 ---
 Wentworth's copywriting law: Quality = 1 / (number of Contributors)
 

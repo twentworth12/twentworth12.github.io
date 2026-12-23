@@ -4,6 +4,9 @@ title: "Oh Shit, Now What?"
 date: 2019-04-17 09:51:12 +0000
 categories:
   - "Uncategorized"
+kind: essay
+topics:
+  - "Marketing Leadership"
 ---
 Okay let me start by paying off this clickbait headline right away: A couple of months ago I was diagnosed with Type 2 Diabetes. TL;DR I made life changes, and so far they are working.
 

@@ -8,6 +8,9 @@ tags:
   - "Drift"
   - "JavaScript"
   - "Marketing"
+kind: essay
+topics:
+  - "Writing"
 ---
 A long time ago <a href="https://cs.illinois.edu" target="_blank" rel="noopener">in a galaxy far, far away</a> — I was a Computer Science major at the University of Illinois. I grew up programming in BASIC on a variety of hardware, including my beloved <a href="http://oldcomputers.net/ti994a.html" target="_blank" rel="noopener">TI 99/4A</a> and then later a Commodore Amiga. My parents came up with a brilliant strategy to get me to learn to program — you want to play games on the computer? Build them.
 

@@ -4,6 +4,9 @@ title: "Vibe coding an iOS app + deploying to the App Store"
 date: 2025-07-22 20:30:24 +0000
 categories:
   - "Uncategorized"
+kind: essay
+topics:
+  - "AI & Agents"
 ---
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;"><iframe src="https://www.loom.com/embed/ecaf982f2e5245cc8274d013f824daab" frameborder="0" allowfullscreen style="position:absolute;top:0;left:0;width:100%;height:100%;"></iframe></div>
 

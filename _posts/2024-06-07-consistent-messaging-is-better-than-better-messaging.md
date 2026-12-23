@@ -4,6 +4,9 @@ title: "Consistent Messaging is Better than Better Messaging"
 date: 2024-06-07 17:35:14 +0000
 categories:
   - "Uncategorized"
+kind: note
+topics:
+  - "Copywriting"
 ---
 By the time you are sick of repeating a message, sales are just starting to get it.
 

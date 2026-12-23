@@ -4,6 +4,9 @@ title: "Sales Engineers Know the Customer Best"
 date: 2026-09-09 15:04:00 +0000
 categories:
   - "Marketing"
+kind: essay
+topics:
+  - "Product Marketing"
 ---
 Sales engineers know the customer best.
 

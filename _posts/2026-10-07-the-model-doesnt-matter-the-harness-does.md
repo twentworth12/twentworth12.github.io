@@ -4,6 +4,11 @@ title: "The Model Doesn't Matter. The Harness Does."
 date: 2026-10-07 14:30:00 +0000
 categories:
   - "AI"
+kind: essay
+topics:
+  - "AI & Agents"
+start_here: true
+start_order: 3
 ---
 The model doesn't matter. The harness does.
 
